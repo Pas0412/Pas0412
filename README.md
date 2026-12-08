@@ -6,13 +6,13 @@
 ![](https://img.shields.io/badge/Software-Engineer-lightblue?logoColor=lightblue)
 ![](https://img.shields.io/badge/Data-Science-lightgreen?logoColor=lightgreen)
 
-- 🔭 I'm currently working at Xiamen Port Holding Group Co,ltd in Xiamen, China :cn:.
+- 🔭 I'm currently working at Fujian Port Technology Group Co,ltd in Xiamen, China :cn:.
 - 🎓 Master degree of Software Engineering + Data Science from UTBM in Belfort, France :fr:.
 - 🎓 Bachelor's degree of Information Engineering from Shanghai University.
 
 - <img src="https://user-images.githubusercontent.com/68329670/174433276-1b8eec66-09b1-4623-9634-39d28a213953.png" width="20"> My Linkedin: https://www.linkedin.com/in/yonghui-huang-b2706a15b/
 
-- <img src="https://user-images.githubusercontent.com/68329670/184053894-7f2ddeef-d4a6-4c6a-bf41-e8d2e0dfe2eb.png" width="20"> My Personal Website: http://huangyonghui.cn
+- <img src="https://user-images.githubusercontent.com/68329670/184053894-7f2ddeef-d4a6-4c6a-bf41-e8d2e0dfe2eb.png" width="20"> My Personal Website: http://www.huangyonghui.work
 
 
 🛠️Skills
